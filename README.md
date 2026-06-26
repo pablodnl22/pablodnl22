@@ -19,6 +19,5 @@ clean architecture, code that's easy to delete, and a dev environment tuned to t
 
 ---
 
-📫 **pablodnl22@gmail.com**
-<!-- Tip: add your LinkedIn here too, e.g. · [LinkedIn](https://linkedin.com/in/your-handle) -->
+📫 **pablodnl22@gmail.com** · [LinkedIn](https://www.linkedin.com/in/pablo-d-s%C3%A1nchez-torres-a16481168/)
 
