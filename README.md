@@ -17,9 +17,8 @@ clean architecture, code that's easy to delete, and a dev environment tuned to t
 - **[nvim-config](https://github.com/pablodnl22/nvim-config)** — Neovim from scratch: lazy.nvim, LSP, Telescope, Harpoon, Treesitter.
 - **[freepik-country-check-api](https://github.com/pablodnl22/freepik-country-check-api)** — a small REST API built the way I like to build: hexagonal layers, value objects, a custom query bus with middleware.
 
-<!--
-  TODO (edit on github.com, then delete this comment):
-  Add a contact line once you've decided what to share, e.g.:
-  📫  [LinkedIn](https://linkedin.com/in/your-handle) · your-personal@email.com
-  Optionally add your location to the intro.
--->
+---
+
+📫 **pablodnl22@gmail.com**
+<!-- Tip: add your LinkedIn here too, e.g. · [LinkedIn](https://linkedin.com/in/your-handle) -->
+
